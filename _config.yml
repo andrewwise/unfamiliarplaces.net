@@ -41,6 +41,11 @@ plugins:
   - jekyll-paginate
   - jekyll-sitemap
 
+# Silence Sass deprecation warnings from the remote theme's vendored Bootstrap 4.
+# Warnings from our own SCSS (assets/main.scss) still show.
+sass:
+  quiet_deps: true
+
 # Exclude from processing.
 # The following items will not be processed, by default.
 # Any item listed under the `exclude:` key here will be automatically added to
