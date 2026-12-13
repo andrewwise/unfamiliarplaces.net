@@ -35,3 +35,6 @@ gem "wdm", "~> 0.1.1", :platforms => [:mingw, :x64_mingw, :mswin]
 gem "http_parser.rb", "~> 0.6.0", :platforms => [:jruby]
 
 gem "jekyll-remote-theme"
+# No longer default gems in Ruby 4.0, and Jekyll 4.4 / Liquid 4 don't declare them.
+gem "logger"
+gem "bigdecimal"
