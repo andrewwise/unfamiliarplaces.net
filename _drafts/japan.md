@@ -10,9 +10,9 @@ background: /images/posts/guides/japan/IMG_4725.JPG
 
 # Overview
 
-I've visited Japan back in March/April 2019 during the cherry blossom season, so this is far from a comprehensive guide. However, I thought it would be useful to share some of my tips for travelling in Japan. This mainly focuses on Tokyo, Kyoto and Osaka, as these are the places myself and my wife Dani visited. They are very easy to get between using the Shinkansen (bullet train).
+I visited Japan back in March/April 2019 during the cherry blossom season, so this is far from a comprehensive guide. However, I thought it would be useful to share some of my tips for travelling in Japan. This mainly focuses on Tokyo, Kyoto and Osaka, as these are the places myself and my wife Dani visited. They are very easy to get between using the Shinkansen (bullet train).
 
-When we visited we spent 7 nights in [Tokyo](#tokyo), 4 nights in [Kyoto](#kyoto), 2 nights in [Osaka](#osaka), including a day trip to [Nara](#nara), and then 2 nights in Tokyo again before flying home. Keep in mind we were also seeing 3 friends while in Tokyo, so opted spend a couple extra time there.
+When we visited we spent 7 nights in [Tokyo](#tokyo), 4 nights in [Kyoto](#kyoto), 2 nights in [Osaka](#osaka), including a day trip to [Nara](#nara), and then 2 nights in Tokyo again before flying home. We were also seeing 3 friends while in Tokyo, so opted spend extra time there.
 
 # Tokyo
 
@@ -64,7 +64,7 @@ Public transport in Japan is excellent and extremely easy to use. The only sligh
 
 ## Food
 
-There's so much great food in Japan. It's been a while since we visited so I'll only mention one place that we visited as it's very good and very convenient. That is T's Tantan, a vegan ramen restaurant in Tokyo station. It's located in the underground mall area of the station, near the Yaesu South Exit. The ramen is excellent and they have a few different varieties to choose from.
+There's so much great food in Japan. It's been a while since we visited so I'll only mention one place that we visited as it's very good and very convenient. That is [T's Tantan](https://ts-restaurant.jp/tantan/), a vegan ramen restaurant in Tokyo station. It's located in the underground mall area of the station, near the Yaesu South Exit. The ramen is excellent and they have a few different varieties to choose from.
 
 It's also worth mentioning that convenience stores in Japan are worth visiting for food. We often picked up snacks, drinks and lunch from them. The main chains to look out for are 7-Eleven, Lawson and FamilyMart.
 
